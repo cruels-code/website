@@ -70,7 +70,7 @@
           {
             "token": {
               "token_id": "13",
-              "name": "𝔄𝔯𝔱𝔣𝔦𝔞 ℑ𝔫𝔱𝔢𝔩𝔩𝔦𝔤𝔢𝔫𝔱𝔦𝔞",
+              "name": "𝔄𝔯𝔱𝔣𝔦𝔞 ℑ𝔫𝔱��𝔩𝔩𝔦𝔤𝔢𝔫𝔱𝔦𝔞",
               "mime": "image/gif",
               "display_uri": "ipfs://QmQKyBoUVe6x9DnZcLrFar1ADBjyH4hzEc68FJaG1CTTqE",
               "thumbnail_uri": "ipfs://QmQSrKD2Dp9JAFheS43ykn7AVX6psSixiAgCUatpNsAEC4",
@@ -8786,7 +8786,7 @@
                 },
                 {
                   "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-                  "quantity": 7
+                  "quantity": 6
                 },
                 {
                   "holder_address": "tz1hmq6iGPZc7ifEedVj3oyJqNr8xSa7sEMc",
@@ -8794,6 +8794,10 @@
                 },
                 {
                   "holder_address": "tz1biKU3xnysM6WXAYN9Qsp9siv8Ttz5f7UY",
+                  "quantity": 1
+                },
+                {
+                  "holder_address": "tz1cjHCorsyNqN3cWWKoYpzycBJmpifyoWd6",
                   "quantity": 1
                 }
               ]
@@ -12893,7 +12897,7 @@
           },
           {
             "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-            "quantity": 7
+            "quantity": 6
           },
           {
             "holder_address": "tz1hmq6iGPZc7ifEedVj3oyJqNr8xSa7sEMc",
@@ -12901,6 +12905,10 @@
           },
           {
             "holder_address": "tz1biKU3xnysM6WXAYN9Qsp9siv8Ttz5f7UY",
+            "quantity": 1
+          },
+          {
+            "holder_address": "tz1cjHCorsyNqN3cWWKoYpzycBJmpifyoWd6",
             "quantity": 1
           }
         ]
