@@ -8778,7 +8778,7 @@
               "thumbnail_uri": "ipfs://bafybeichcwwbs6xjxapeztgcp6ohivbkj7oji5j7i5pwgztqlwlhxmsi2q",
               "artifact_uri": "ipfs://bafybeiaslydcx34mifun2s53bssydvl2dbbu3re3wt45pero3cczjjy25y",
               "fa_contract": "KT1E9Qo9FTYziBnkkSUoGzJm7ckSQSZG6qjg",
-              "supply": 10,
+              "supply": 5,
               "holders": [
                 {
                   "holder_address": "tz1X7nLriHxPAc7en8u4czTkDReJQ756Hb5w",
@@ -8786,7 +8786,7 @@
                 },
                 {
                   "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-                  "quantity": 6
+                  "quantity": 1
                 },
                 {
                   "holder_address": "tz1hmq6iGPZc7ifEedVj3oyJqNr8xSa7sEMc",
@@ -8795,6 +8795,10 @@
                 {
                   "holder_address": "tz1biKU3xnysM6WXAYN9Qsp9siv8Ttz5f7UY",
                   "quantity": 1
+                },
+                {
+                  "holder_address": "tz1burnburnburnburnburnburnburjAYjjX",
+                  "quantity": 5
                 },
                 {
                   "holder_address": "tz1cjHCorsyNqN3cWWKoYpzycBJmpifyoWd6",
@@ -9334,6 +9338,28 @@
                 },
                 {
                   "holder_address": "tz1e1EkfxFQWMorVJZGTW2cnNterNb3o4iLt",
+                  "quantity": 1
+                }
+              ]
+            }
+          },
+          {
+            "token": {
+              "token_id": "887234",
+              "name": "Elsewhere̷̥̠̩͈̣͎͂̏̿͐̆̽̿̄̀̏͝'",
+              "mime": "application/x-directory",
+              "display_uri": "ipfs://QmPNukTL6t4STqtF5N3MJF2Jt53AVne6NNuGJvRGQp2zcG",
+              "thumbnail_uri": "ipfs://QmQ6prvZag7WEV3RVqYFBrnwuwaAnGE9bNrTXoip8QKVtJ",
+              "artifact_uri": "ipfs://bafybeifelfwphchomoajny2m5hepzrmat7bxaxspocgt3yyh35zmdol5zm",
+              "fa_contract": "KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton",
+              "supply": 1,
+              "holders": [
+                {
+                  "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
+                  "quantity": 0
+                },
+                {
+                  "holder_address": "KT18iSHoRW1iogamADWwQSDoZa3QkN4izkqj",
                   "quantity": 1
                 }
               ]
@@ -12889,7 +12915,7 @@
         "thumbnail_uri": "ipfs://bafybeichcwwbs6xjxapeztgcp6ohivbkj7oji5j7i5pwgztqlwlhxmsi2q",
         "artifact_uri": "ipfs://bafybeiaslydcx34mifun2s53bssydvl2dbbu3re3wt45pero3cczjjy25y",
         "fa_contract": "KT1E9Qo9FTYziBnkkSUoGzJm7ckSQSZG6qjg",
-        "supply": 10,
+        "supply": 5,
         "holders": [
           {
             "holder_address": "tz1X7nLriHxPAc7en8u4czTkDReJQ756Hb5w",
@@ -12897,7 +12923,7 @@
           },
           {
             "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-            "quantity": 6
+            "quantity": 1
           },
           {
             "holder_address": "tz1hmq6iGPZc7ifEedVj3oyJqNr8xSa7sEMc",
@@ -12906,6 +12932,10 @@
           {
             "holder_address": "tz1biKU3xnysM6WXAYN9Qsp9siv8Ttz5f7UY",
             "quantity": 1
+          },
+          {
+            "holder_address": "tz1burnburnburnburnburnburnburjAYjjX",
+            "quantity": 5
           },
           {
             "holder_address": "tz1cjHCorsyNqN3cWWKoYpzycBJmpifyoWd6",
