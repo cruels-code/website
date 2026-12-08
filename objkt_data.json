@@ -70,7 +70,7 @@
           {
             "token": {
               "token_id": "13",
-              "name": "𝔄𝔯𝔱𝔣𝔦𝔞 ℑ𝔫𝔱𝔢����𝔩𝔦𝔤𝔢𝔫𝔱𝔦𝔞",
+              "name": "𝔄𝔯𝔱𝔣𝔦𝔞 ℑ𝔫𝔱𝔢𝔩𝔩𝔦𝔤𝔢𝔫𝔱𝔦𝔞",
               "mime": "image/gif",
               "display_uri": "ipfs://QmQKyBoUVe6x9DnZcLrFar1ADBjyH4hzEc68FJaG1CTTqE",
               "thumbnail_uri": "ipfs://QmQSrKD2Dp9JAFheS43ykn7AVX6psSixiAgCUatpNsAEC4",
@@ -2390,7 +2390,7 @@
           {
             "token": {
               "token_id": "725833",
-              "name": "��ｏｒｒｕｐｔｅｄ ░ ｃｌｏｕｄ＃１２",
+              "name": "ｃｏｒｒｕｐｔｅｄ ░ ｃｌｏｕｄ＃１２",
               "mime": "image/png",
               "display_uri": "ipfs://QmUAkw18mC5n8yFGNrgRT2Grh1eNbVpZHTgWZK9wQo3UP9",
               "thumbnail_uri": "ipfs://QmNrhZHUaEqxhyLfqoq1mtHSipkWHeT31LNHb1QEbDHgnc",
@@ -4454,7 +4454,7 @@
           {
             "token": {
               "token_id": "6",
-              "name": "H̵͚͚͍̚Ỹ̷͇͘͜P̵̗̋Ȇ̶͇͎͛R̸̢̚͜C̷͍̺̳͗̕Ǘ̶̆̀ͅB̷̘̳̌̃Ȩ̷̦͕̓͛",
+              "name": "H̵͚͚͍̚Ỹ̷͇͘͜P̵̗̋Ȇ̶͇͎͛R̸̢̚͜C̷͍̺̳͗̕Ǘ̶̆̀ͅB��̘̳̌̃Ȩ̷̦͕̓͛",
               "mime": "video/mp4",
               "display_uri": "ipfs://QmZXy73JCSUBaM4egUzfRGxBTu54KAtqbUs8jgdaPSvq4D",
               "thumbnail_uri": "ipfs://QmPBVbz91vdpttbPo7j18PMCUQjUc2GSr5TRhXMcZSUF2U",
@@ -8809,6 +8809,28 @@
           },
           {
             "token": {
+              "token_id": "26",
+              "name": "Latent Prosopagnosiä̸̢̭̦̝̙̣́",
+              "mime": "application/x-directory",
+              "display_uri": "ipfs://bafybeiha6g7hrpeecsatw4ul4yvpwluklruiudcoaov2tn33a4hy5sbvzy",
+              "thumbnail_uri": "ipfs://bafybeiha6g7hrpeecsatw4ul4yvpwluklruiudcoaov2tn33a4hy5sbvzy",
+              "artifact_uri": "ipfs://bafybeieqb3xxglhlv2b4h7ezijdpbcfxzf4bpgviux57dzp5bgaha247le",
+              "fa_contract": "KT1E9Qo9FTYziBnkkSUoGzJm7ckSQSZG6qjg",
+              "supply": 5,
+              "holders": [
+                {
+                  "holder_address": "tz1X7nLriHxPAc7en8u4czTkDReJQ756Hb5w",
+                  "quantity": 1
+                },
+                {
+                  "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
+                  "quantity": 4
+                }
+              ]
+            }
+          },
+          {
+            "token": {
               "token_id": "10",
               "name": "Phosphenes",
               "mime": "application/x-directory",
@@ -12944,6 +12966,26 @@
           {
             "holder_address": "tz1cjHCorsyNqN3cWWKoYpzycBJmpifyoWd6",
             "quantity": 1
+          }
+        ]
+      },
+      {
+        "token_id": "26",
+        "name": "Latent Prosopagnosiä̸̢̭̦̝̙̣́",
+        "mime": "application/x-directory",
+        "display_uri": "ipfs://bafybeiha6g7hrpeecsatw4ul4yvpwluklruiudcoaov2tn33a4hy5sbvzy",
+        "thumbnail_uri": "ipfs://bafybeiha6g7hrpeecsatw4ul4yvpwluklruiudcoaov2tn33a4hy5sbvzy",
+        "artifact_uri": "ipfs://bafybeieqb3xxglhlv2b4h7ezijdpbcfxzf4bpgviux57dzp5bgaha247le",
+        "fa_contract": "KT1E9Qo9FTYziBnkkSUoGzJm7ckSQSZG6qjg",
+        "supply": 5,
+        "holders": [
+          {
+            "holder_address": "tz1X7nLriHxPAc7en8u4czTkDReJQ756Hb5w",
+            "quantity": 1
+          },
+          {
+            "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
+            "quantity": 4
           }
         ]
       },
