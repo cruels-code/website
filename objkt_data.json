@@ -70,7 +70,7 @@
           {
             "token": {
               "token_id": "13",
-              "name": "𝔄𝔯𝔱𝔣𝔦𝔞 ℑ𝔫𝔱��𝔩𝔩𝔦𝔤𝔢𝔫𝔱𝔦𝔞",
+              "name": "𝔄𝔯𝔱𝔣𝔦𝔞 ℑ𝔫𝔱𝔢��𝔩𝔦𝔤𝔢𝔫𝔱𝔦𝔞",
               "mime": "image/gif",
               "display_uri": "ipfs://QmQKyBoUVe6x9DnZcLrFar1ADBjyH4hzEc68FJaG1CTTqE",
               "thumbnail_uri": "ipfs://QmQSrKD2Dp9JAFheS43ykn7AVX6psSixiAgCUatpNsAEC4",
@@ -2390,7 +2390,7 @@
           {
             "token": {
               "token_id": "725833",
-              "name": "ｃｏｒｒｕｐｔｅｄ ░ ｃｌｏｕｄ＃１２",
+              "name": "ｃ���ｒｒｕｐｔｅｄ ░ ｃｌｏｕｄ＃１２",
               "mime": "image/png",
               "display_uri": "ipfs://QmUAkw18mC5n8yFGNrgRT2Grh1eNbVpZHTgWZK9wQo3UP9",
               "thumbnail_uri": "ipfs://QmNrhZHUaEqxhyLfqoq1mtHSipkWHeT31LNHb1QEbDHgnc",
@@ -8288,7 +8288,7 @@
           {
             "token": {
               "token_id": "3",
-              "name": "alignment̴͈͑",
+              "name": "alignment̴͑��",
               "mime": "application/x-directory",
               "display_uri": "ipfs://bafkreifrlstbrttffdyq2ou2hpce3tudhhckaf4zvmm5ad2iby27g4535u",
               "thumbnail_uri": "ipfs://bafkreifrlstbrttffdyq2ou2hpce3tudhhckaf4zvmm5ad2iby27g4535u",
@@ -8824,7 +8824,11 @@
                 },
                 {
                   "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-                  "quantity": 4
+                  "quantity": 3
+                },
+                {
+                  "holder_address": "tz1hhG3vN2NCoPZepvEbKHBFQ5denwNJwHXP",
+                  "quantity": 1
                 }
               ]
             }
@@ -12985,13 +12989,17 @@
           },
           {
             "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-            "quantity": 4
+            "quantity": 3
+          },
+          {
+            "holder_address": "tz1hhG3vN2NCoPZepvEbKHBFQ5denwNJwHXP",
+            "quantity": 1
           }
         ]
       },
       {
         "token_id": "3",
-        "name": "alignment̴͈͑",
+        "name": "alignment̴͑��",
         "mime": "application/x-directory",
         "display_uri": "ipfs://bafkreifrlstbrttffdyq2ou2hpce3tudhhckaf4zvmm5ad2iby27g4535u",
         "thumbnail_uri": "ipfs://bafkreifrlstbrttffdyq2ou2hpce3tudhhckaf4zvmm5ad2iby27g4535u",
