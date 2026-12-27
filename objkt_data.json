@@ -70,7 +70,7 @@
           {
             "token": {
               "token_id": "13",
-              "name": "𝔄𝔯𝔱𝔣𝔦𝔞 ℑ𝔫𝔱����𝔩𝔩𝔦𝔤𝔢𝔫𝔱𝔦𝔞",
+              "name": "𝔄𝔯𝔱𝔣𝔦𝔞 ℑ𝔫𝔱𝔢���𝔩𝔦𝔤𝔢𝔫𝔱𝔦𝔞",
               "mime": "image/gif",
               "display_uri": "ipfs://QmQKyBoUVe6x9DnZcLrFar1ADBjyH4hzEc68FJaG1CTTqE",
               "thumbnail_uri": "ipfs://QmQSrKD2Dp9JAFheS43ykn7AVX6psSixiAgCUatpNsAEC4",
@@ -1240,7 +1240,7 @@
           {
             "token": {
               "token_id": "2527",
-              "name": "Sculptural Entropy̶̥̖̮̗͚̹̦͍̱̥̑ #15",
+              "name": "Sculptural Entropy̶��̖̮̗͚̹̦͍̱̥̑ #15",
               "mime": "application/x-directory",
               "display_uri": null,
               "thumbnail_uri": "https://media.bootloader.art/generic-web/v1/thumbnail/2527?v=1",
@@ -4454,7 +4454,7 @@
           {
             "token": {
               "token_id": "6",
-              "name": "H̵͚͚͍̚Ỹ̷͇͘͜P̵̗̋Ȇ̶͇͎͛R̸̢̚͜C̷͍̺̳͗̕Ǘ̶̆̀ͅB̷̘̳̌̃Ȩ̷̦͕̓͛",
+              "name": "H̵͚͚͍̚Ỹ̷͇͘͜P̵̗̋Ȇ̶͇͎͛R̸̢̚͜C̷͍̺̳͗̕Ǘ̶̆̀ͅB̷̌̃��̳Ȩ̷̦͕̓͛",
               "mime": "video/mp4",
               "display_uri": "ipfs://QmZXy73JCSUBaM4egUzfRGxBTu54KAtqbUs8jgdaPSvq4D",
               "thumbnail_uri": "ipfs://QmPBVbz91vdpttbPo7j18PMCUQjUc2GSr5TRhXMcZSUF2U",
@@ -8786,7 +8786,7 @@
                 },
                 {
                   "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-                  "quantity": 1
+                  "quantity": 0
                 },
                 {
                   "holder_address": "tz1hmq6iGPZc7ifEedVj3oyJqNr8xSa7sEMc",
@@ -8802,6 +8802,10 @@
                 },
                 {
                   "holder_address": "tz1cjHCorsyNqN3cWWKoYpzycBJmpifyoWd6",
+                  "quantity": 1
+                },
+                {
+                  "holder_address": "tz2Br5XneF5FccNd4oDMfg7gHN8d23V33XvJ",
                   "quantity": 1
                 }
               ]
@@ -8824,10 +8828,14 @@
                 },
                 {
                   "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-                  "quantity": 3
+                  "quantity": 2
                 },
                 {
                   "holder_address": "tz1hhG3vN2NCoPZepvEbKHBFQ5denwNJwHXP",
+                  "quantity": 1
+                },
+                {
+                  "holder_address": "tz2Br5XneF5FccNd4oDMfg7gHN8d23V33XvJ",
                   "quantity": 1
                 }
               ]
@@ -12953,7 +12961,7 @@
           },
           {
             "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-            "quantity": 1
+            "quantity": 0
           },
           {
             "holder_address": "tz1hmq6iGPZc7ifEedVj3oyJqNr8xSa7sEMc",
@@ -12969,6 +12977,10 @@
           },
           {
             "holder_address": "tz1cjHCorsyNqN3cWWKoYpzycBJmpifyoWd6",
+            "quantity": 1
+          },
+          {
+            "holder_address": "tz2Br5XneF5FccNd4oDMfg7gHN8d23V33XvJ",
             "quantity": 1
           }
         ]
@@ -12989,10 +13001,14 @@
           },
           {
             "holder_address": "tz1h7sQhBdKfiiAYXvtTFNPocFG92b47K94Y",
-            "quantity": 3
+            "quantity": 2
           },
           {
             "holder_address": "tz1hhG3vN2NCoPZepvEbKHBFQ5denwNJwHXP",
+            "quantity": 1
+          },
+          {
+            "holder_address": "tz2Br5XneF5FccNd4oDMfg7gHN8d23V33XvJ",
             "quantity": 1
           }
         ]
